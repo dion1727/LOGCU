@@ -1,0 +1,39 @@
+# Data praktikum, ekspor, dan laporan lokal
+database/
+data_contoh/
+password_*.txt
+laporan/
+*.docx
+*.zip
+*.db
+*.sqlite*
+*.bak
+*.tmp
+*.log
+
+# Konfigurasi lokal dan kredensial
+.env
+.env.*
+*.env
+.envrc
+secrets/
+credentials*.json
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+
+# Python dan editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
